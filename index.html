@@ -606,7 +606,7 @@
         var wasLoggedInAtPageLoad = false;
 
         // Bump this value and version.json together for every published page update.
-        var APP_VERSION = "2026-12-06.2";
+        var APP_VERSION = "2026-12-06.3";
         var versionGate = document.getElementById("versionGate");
         var versionGateMessage = document.getElementById("versionGateMessage");
         var versionCheckPromise = null;
@@ -684,6 +684,7 @@
           if (visitorTotalForPageLoad !== 300 && visitorTotalForPageLoad !== 350 && visitorTotalForPageLoad !== 400) return;
           state.specialVisitorUnlocked = true;
           if (state.currentMemberId) render();
+          window.alert(visitorTotalForPageLoad + "번째 방문자 분께서는 모든 선수를 확인할 수 있습니다 :)");
         }
 
         async function recordPageLoad() {
