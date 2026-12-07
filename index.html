@@ -606,7 +606,7 @@
         var wasLoggedInAtPageLoad = false;
 
         // Bump this value and version.json together for every published page update.
-        var APP_VERSION = "2026-12-06.1";
+        var APP_VERSION = "2026-12-06.2";
         var versionGate = document.getElementById("versionGate");
         var versionGateMessage = document.getElementById("versionGateMessage");
         var versionCheckPromise = null;
@@ -681,7 +681,7 @@
 
         function applySpecialVisitUnlock() {
           if (state.specialVisitorUnlocked || !initialAuthResolved || !wasLoggedInAtPageLoad) return;
-          if (visitorTotalForPageLoad !== 350 && visitorTotalForPageLoad !== 400) return;
+          if (visitorTotalForPageLoad !== 300 && visitorTotalForPageLoad !== 350 && visitorTotalForPageLoad !== 400) return;
           state.specialVisitorUnlocked = true;
           if (state.currentMemberId) render();
         }
